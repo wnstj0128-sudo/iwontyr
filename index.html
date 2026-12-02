@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>IwontYR Stock Intelligence</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <aside class="sidebar" aria-label="분석 메뉴">
+        <div class="brand">
+          <span class="brand-mark">IY</span>
+          <div>
+            <h1>IwontYR</h1>
+            <p>시장 지능 대시보드</p>
+          </div>
+        </div>
+
+        <nav class="nav-list">
+          <button class="nav-item active" data-view="overview">종합</button>
+          <button class="nav-item" data-view="themes">테마 흐름</button>
+          <button class="nav-item" data-view="signals">시그널</button>
+          <button class="nav-item" data-view="evidence">근거</button>
+          <button class="nav-item" data-view="risk">과최적화</button>
+        </nav>
+
+        <section class="run-mode">
+          <span>거래 모드</span>
+          <strong>리서치 전용</strong>
+        </section>
+      </aside>
+
+      <section class="workspace">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Prototype Dashboard</p>
+            <h2>테마가 어디서 시작해 어디로 번지는지 추적합니다</h2>
+          </div>
+          <div class="market-clock">
+            <span>KRX</span>
+            <strong id="clock">--:--</strong>
+          </div>
+        </header>
+
+        <section class="view active" id="overview">
+          <div class="metric-grid">
+            <article class="metric">
+              <span>시장 온도</span>
+              <strong id="marketHeat">0</strong>
+              <p>글로벌 위험선호와 국내 수급을 합성</p>
+            </article>
+            <article class="metric">
+              <span>테마 확산</span>
+              <strong id="themeSpread">0</strong>
+              <p>주도 테마의 관련 섹터 확장도</p>
+            </article>
+            <article class="metric">
+              <span>과최적화 위험</span>
+              <strong id="overfitRisk">0</strong>
+              <p>검증 부족, 민감도, 거래비용 반영</p>
+            </article>
+            <article class="metric">
+              <span>실거래 준비</span>
+              <strong>0%</strong>
+              <p>브로커 API 연결 전 리서치 모드</p>
+            </article>
+          </div>
+
+          <div class="main-grid">
+            <section class="panel">
+              <div class="panel-heading">
+                <h3>오늘의 주도 테마</h3>
+                <span>sample data</span>
+              </div>
+              <div id="themeCards" class="theme-cards"></div>
+            </section>
+
+            <section class="panel">
+              <div class="panel-heading">
+                <h3>관찰 종목</h3>
+                <span>scoreboard</span>
+              </div>
+              <div class="stock-table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>종목</th>
+                      <th>테마</th>
+                      <th>점수</th>
+                      <th>판정</th>
+                    </tr>
+                  </thead>
+                  <tbody id="stockRows"></tbody>
+                </table>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <section class="view" id="themes">
+          <section class="panel full">
+            <div class="panel-heading">
+              <h3>테마 흐름도</h3>
+              <span>capital rotation map</span>
+            </div>
+            <div id="flowMap" class="flow-map" aria-label="테마 흐름도"></div>
+          </section>
+        </section>
+
+        <section class="view" id="signals">
+          <section class="panel full">
+            <div class="panel-heading">
+              <h3>멀티팩터 시그널</h3>
+              <span>balanced signal engine</span>
+            </div>
+            <div id="signalBars" class="signal-bars"></div>
+          </section>
+        </section>
+
+        <section class="view" id="evidence">
+          <section class="panel full">
+            <div class="panel-heading">
+              <h3>근거 원장</h3>
+              <span>why this matters</span>
+            </div>
+            <div id="evidenceList" class="evidence-list"></div>
+          </section>
+        </section>
+
+        <section class="view" id="risk">
+          <section class="panel full">
+            <div class="panel-heading">
+              <h3>과최적화 방지 체크</h3>
+              <span>trust, but verify</span>
+            </div>
+            <div id="riskChecks" class="risk-checks"></div>
+          </section>
+        </section>
+      </section>
+    </main>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
+
